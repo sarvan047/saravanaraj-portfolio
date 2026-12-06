@@ -44,6 +44,18 @@ pipeline {
                       -p 8089:80 \
                       saravanarajaws/saravanaraj-portfolio:latest
                 '''
+               
+        stage('Health Check') {
+            steps {
+                sh '''
+                    echo "Checking Portfolio Website..."
+                    sleep 5
+                    curl --fail --silent --show-error http://localhost:8089
+                    echo "Portfolio Website is Healthy!"
+                '''
+            }
+        }
+ 
             }
         }
     }
