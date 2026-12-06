@@ -13,7 +13,7 @@ pipeline {
         stage('Build Docker Image') {
             steps {
                 sh '''
-                    sudo docker build -t saravanarajaws/saravanaraj-portfolio:latest .
+                    docker build -t saravanarajaws/saravanaraj-portfolio:latest .
                 '''
             }
         }
@@ -26,9 +26,9 @@ pipeline {
                     passwordVariable: 'DOCKER_PASS'
                 )]) {
                     sh '''
-                        echo "$DOCKER_PASS" | sudo docker login -u "$DOCKER_USER" --password-stdin
-                        sudo docker push saravanarajaws/saravanaraj-portfolio:latest
-                        sudo docker logout
+                        echo "$DOCKER_PASS" | docker login -u "$DOCKER_USER" --password-stdin
+                        docker push saravanarajaws/saravanaraj-portfolio:latest
+                        docker logout
                     '''
                 }
             }
@@ -37,9 +37,9 @@ pipeline {
         stage('Deploy Container') {
             steps {
                 sh '''
-                    sudo docker stop portfolio-container || true
-                    sudo docker rm portfolio-container || true
-                    sudo docker run -d \
+                    docker stop portfolio-container || true
+                    docker rm portfolio-container || true
+                    docker run -d \
                       --name portfolio-container \
                       -p 8089:80 \
                       saravanarajaws/saravanaraj-portfolio:latest
