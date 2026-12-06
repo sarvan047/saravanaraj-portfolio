@@ -2,123 +2,354 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Saravanaraj | IT & DevOps Portfolio</title>
-    <style>
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background: #f4f7fb;
-            color: #222;
-        }
-        header {
-            background: #14213d;
-            color: white;
-            text-align: center;
-            padding: 55px 20px;
-        }
-        header h1 { font-size: 38px; }
-        nav {
-            background: #20365f;
-            padding: 15px;
-            text-align: center;
-        }
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin: 12px;
-        }
-        section {
-            max-width: 900px;
-            margin: 25px auto;
-            padding: 25px;
-            background: white;
-            border-radius: 10px;
-        }
-        h2 { color: #14213d; }
-        .skills span {
-            display: inline-block;
-            background: #e3edff;
-            padding: 10px 15px;
-            margin: 5px;
-            border-radius: 5px;
-        }
-        footer {
-            background: #14213d;
-            color: white;
-            text-align: center;
-            padding: 20px;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Saravanaraj Jayaraman | DevOps Automation Engineer</title>
+<meta name="description" content="Professional portfolio of Saravanaraj Jayaraman, DevOps Automation Engineer skilled in AWS, Azure, Jenkins, Terraform, Ansible, Docker and Kubernetes.">
+
+<style>
+* { margin:0; padding:0; box-sizing:border-box; scroll-behavior:smooth; }
+body {
+    font-family: Arial, sans-serif;
+    background:#0b1220;
+    color:#e5e7eb;
+    line-height:1.7;
+}
+nav {
+    position:sticky; top:0; z-index:10;
+    background:#111c30; padding:17px 7%;
+    display:flex; justify-content:space-between; align-items:center;
+    flex-wrap:wrap; gap:12px;
+}
+nav .logo { color:#38bdf8; font-size:21px; font-weight:bold; }
+nav a { color:#dbeafe; text-decoration:none; margin-left:17px; font-size:14px; }
+nav a:hover { color:#38bdf8; }
+.hero {
+    min-height:440px; padding:100px 8%;
+    background:linear-gradient(120deg,#14213d,#123b5d);
+    display:flex; flex-direction:column; justify-content:center;
+}
+.hero .tag { color:#38bdf8; font-weight:bold; letter-spacing:2px; }
+.hero h1 { font-size:clamp(35px,6vw,58px); margin:12px 0; color:white; }
+.hero h2 { color:#bae6fd; font-size:clamp(19px,3vw,27px); }
+.hero p { max-width:750px; margin-top:18px; color:#d1d5db; }
+.btn {
+    display:inline-block; margin:25px 12px 0 0; padding:11px 20px;
+    border-radius:6px; background:#0284c7; color:white;
+    text-decoration:none; font-weight:bold;
+}
+.btn.secondary { background:transparent; border:1px solid #38bdf8; }
+section { padding:65px 8%; max-width:1200px; margin:auto; }
+.section-title { color:#38bdf8; font-size:29px; margin-bottom:25px; }
+.about-box, .card {
+    background:#14213a; border:1px solid #263b58;
+    border-radius:12px; padding:23px;
+}
+.grid {
+    display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+    gap:18px;
+}
+.card h3 { color:#7dd3fc; margin-bottom:10px; }
+.card p, .card li { color:#cbd5e1; font-size:14px; }
+.card ul { padding-left:19px; }
+.skills { display:flex; flex-wrap:wrap; gap:10px; }
+.skills span {
+    background:#172d49; color:#bae6fd;
+    border:1px solid #285174; border-radius:20px;
+    padding:8px 14px; font-size:14px;
+}
+.experience { margin-bottom:18px; }
+.experience h3 { color:#7dd3fc; }
+.date { color:#94a3b8; font-size:14px; }
+.experience ul { padding-left:20px; margin-top:10px; color:#cbd5e1; }
+.contact a { color:#7dd3fc; text-decoration:none; }
+footer {
+    text-align:center; background:#111c30;
+    padding:25px; color:#94a3b8; font-size:14px;
+}
+@media(max-width:650px) {
+    nav { justify-content:center; }
+    nav a { margin:5px; }
+    .hero { padding:75px 7%; }
+    section { padding:48px 7%; }
+}
+</style>
 </head>
+
 <body>
 
-<header>
-    <h1>Saravanaraj</h1>
-    <h2 style="color:white">IT Support Engineer | Aspiring DevOps Engineer</h2>
-    <p>Welcome to My Professional Portfolio</p>
-</header>
-
 <nav>
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
-    <a href="#contact">Contact</a>
+    <div class="logo">SARAVANARAJ</div>
+    <div>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
 </nav>
 
-<section id="about">
-    <h2>About Me</h2>
+<header class="hero">
+    <div class="tag">DEVOPS AUTOMATION ENGINEER</div>
+    <h1>Saravanaraj Jayaraman</h1>
+    <h2>AWS | Azure | CI/CD | Infrastructure Automation</h2>
     <p>
-        I have 8 years of experience in IT Desktop Support.
-        I have hands-on experience in Windows, Linux,
-        networking, troubleshooting and end-user support.
-        Currently, I am learning AWS and DevOps technologies
-        and building practical projects.
+        DevOps Automation Engineer with 8+ years of overall IT experience,
+        including 5 years in DevOps and 3+ years in system engineering
+        and desktop support. Focused on CI/CD automation, cloud
+        infrastructure, container orchestration and secure deployments.
     </p>
+    <div>
+        <a class="btn" href="#projects">Explore Projects</a>
+        <a class="btn secondary" href="#contact">Contact Me</a>
+    </div>
+</header>
+
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+    <div class="about-box">
+        <p>
+            I am a DevOps Automation Engineer based in Chennai, Tamil Nadu.
+            My experience includes building and maintaining CI/CD pipelines,
+            automating infrastructure provisioning, managing cloud
+            environments and deploying containerized applications.
+        </p>
+        <br>
+        <p>
+            I work with Jenkins, Ansible, Terraform, Python, PowerShell,
+            Docker, Kubernetes, AWS and Azure. I also focus on monitoring,
+            security scanning, incident management and operational
+            documentation.
+        </p>
+    </div>
 </section>
 
 <section id="skills">
-    <h2>Technical Skills</h2>
-    <div class="skills">
-        <span>Windows</span>
-        <span>Linux</span>
-        <span>Networking</span>
-        <span>AWS</span>
-        <span>Git & GitHub</span>
-        <span>Jenkins</span>
-        <span>Docker</span>
-        <span>Kubernetes</span>
-        <span>CI/CD</span>
+    <h2 class="section-title">Technical Skills</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Cloud Platforms</h3>
+            <div class="skills">
+                <span>AWS</span><span>Azure</span><span>EC2</span>
+                <span>S3</span><span>VPC</span><span>RDS</span>
+                <span>IAM</span><span>Lambda</span>
+            </div>
+        </div>
+        <div class="card">
+            <h3>CI/CD & GitOps</h3>
+            <div class="skills">
+                <span>Jenkins</span><span>GitHub Actions</span>
+                <span>Argo CD</span><span>Git</span><span>GitHub</span>
+            </div>
+        </div>
+        <div class="card">
+            <h3>Infrastructure Automation</h3>
+            <div class="skills">
+                <span>Terraform</span><span>Ansible</span>
+                <span>Chef</span><span>Puppet</span>
+            </div>
+        </div>
+        <div class="card">
+            <h3>Containers</h3>
+            <div class="skills">
+                <span>Docker</span><span>Kubernetes</span>
+                <span>Amazon EKS</span><span>Helm</span><span>ECR</span>
+            </div>
+        </div>
+        <div class="card">
+            <h3>Security & Monitoring</h3>
+            <div class="skills">
+                <span>Trivy</span><span>SonarQube</span>
+                <span>CloudWatch</span><span>Prometheus</span>
+                <span>Grafana</span><span>Nagios</span>
+            </div>
+        </div>
+        <div class="card">
+            <h3>Scripting & Systems</h3>
+            <div class="skills">
+                <span>Python</span><span>Bash</span>
+                <span>PowerShell</span><span>Linux</span>
+                <span>Windows Server</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="experience">
+    <h2 class="section-title">Professional Experience</h2>
+
+    <div class="card experience">
+        <h3>DevOps Engineer – Thoughtsol Infotech Ltd.</h3>
+        <div class="date">Jul 2026 – Present | Client: Cars24 Services Pvt Ltd, Chennai</div>
+        <ul>
+            <li>Build and maintain Jenkins Declarative and Multibranch pipelines.</li>
+            <li>Automate provisioning using Ansible, Python and PowerShell.</li>
+            <li>Manage AWS infrastructure using Terraform modules.</li>
+            <li>Deploy containerized workloads on EKS using Helm and Argo CD.</li>
+            <li>Configure monitoring using CloudWatch, Prometheus and Grafana.</li>
+            <li>Handle ServiceNow incidents, RCA and operational runbooks.</li>
+        </ul>
+    </div>
+
+    <div class="card experience">
+        <h3>Senior DevOps Engineer – Cars24 Services Pvt Ltd.</h3>
+        <div class="date">Sep 2021 – May 2026 | Chennai</div>
+        <ul>
+            <li>Automated operational tasks using Ansible, Python, Bash and Ruby.</li>
+            <li>Built Jenkins CI/CD pipelines and integrated notifications.</li>
+            <li>Automated AWS infrastructure using Terraform.</li>
+            <li>Managed Kubernetes, EKS, Helm and Argo CD deployments.</li>
+            <li>Implemented Trivy scanning and SonarQube quality gates.</li>
+            <li>Worked with CloudWatch, Prometheus and Grafana monitoring.</li>
+        </ul>
+    </div>
+
+    <div class="card experience">
+        <h3>System Engineer – Getronics Solutions India Pvt. Ltd.</h3>
+        <div class="date">Sep 2019 – Sep 2021 | Client: Ford Motors Pvt. Ltd.</div>
+        <ul>
+            <li>Administered Windows and Linux servers.</li>
+            <li>Supported server patching, backups and data center operations.</li>
+            <li>Managed Active Directory and network administration.</li>
+            <li>Automated administration tasks using PowerShell and Bash.</li>
+            <li>Handled incident resolution and root cause analysis.</li>
+        </ul>
+    </div>
+
+    <div class="card experience">
+        <h3>Desktop Support Engineer – Staffing Consultants (Bullz)</h3>
+        <div class="date">May 2019 – Sep 2019 | Client: Ford Motors Pvt. Ltd.</div>
+        <p>Provided L1/L2 support for Windows, hardware, networking,
+        Active Directory, printers and enterprise applications.</p>
+    </div>
+
+    <div class="card experience">
+        <h3>Desktop Support Engineer – Quess Corp Limited</h3>
+        <div class="date">Apr 2019 – May 2019 | Client: AGS Transact Technologies</div>
+        <p>Handled end-user troubleshooting, OS installations,
+        hardware support and service tickets.</p>
+    </div>
+
+    <div class="card experience">
+        <h3>Desktop Support Engineer – Planman HR Pvt. Ltd.</h3>
+        <div class="date">Feb 2019 – Mar 2019 | Client: AGS Transact Technologies</div>
+        <p>Supported desktop, laptop, network connectivity and
+        IT service requests.</p>
+    </div>
+
+    <div class="card experience">
+        <h3>Desktop Support Engineer – RT Network Solutions Pvt. Ltd.</h3>
+        <div class="date">Apr 2018 – Feb 2019 | Client: Wipro, Chennai</div>
+        <p>Provided first-line IT support for desktops, printers,
+        Windows systems and network connectivity.</p>
     </div>
 </section>
 
 <section id="projects">
-    <h2>My Projects</h2>
-    <h3>1. Jenkins CI/CD Pipeline</h3>
-    <p>Automated application deployment using GitHub,
-       Jenkins and AWS EC2.</p>
+    <h2 class="section-title">Key Projects</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>AWS Cloud Infrastructure & Security</h3>
+            <p>Multi-AZ VPC, public/private subnets, NAT gateways,
+            bastion hosts, RDS read replicas and S3 lifecycle policies.</p>
+            <p><b>Tools:</b> AWS, VPC, RDS, S3</p>
+        </div>
+        <div class="card">
+            <h3>CI/CD & Container Automation</h3>
+            <p>Jenkins pipeline to build containers, push images to ECR
+            and deploy through Argo CD with rolling updates.</p>
+            <p><b>Tools:</b> Jenkins, Docker, EKS, ECR, Argo CD</p>
+        </div>
+        <div class="card">
+            <h3>Secure Pipeline Gates & Compliance</h3>
+            <p>Integrated Trivy and SonarQube checks into pipelines
+            and applied secrets management and access controls.</p>
+            <p><b>Tools:</b> Trivy, SonarQube, IAM, Ansible Vault</p>
+        </div>
+        <div class="card">
+            <h3>Infrastructure as Code</h3>
+            <p>Created reusable Terraform modules and remote state
+            management for cloud infrastructure provisioning.</p>
+            <p><b>Tools:</b> Terraform, Ansible, AWS</p>
+        </div>
+        <div class="card">
+            <h3>Monitoring & Incident Automation</h3>
+            <p>Configured monitoring, alerting, centralized logs
+            and automated operational notifications.</p>
+            <p><b>Tools:</b> CloudWatch, Prometheus, Grafana, Lambda</p>
+        </div>
+        <div class="card">
+            <h3>Amazon EKS Kubernetes Platform</h3>
+            <p>Provisioned EKS clusters and deployed applications
+            using Helm, ConfigMaps, Secrets and Argo CD GitOps.</p>
+            <p><b>Tools:</b> EKS, Kubernetes, Helm, Terraform</p>
+        </div>
+    </div>
 
-    <h3>2. Docker CI/CD Project</h3>
-    <p>Built Docker images and pushed them to Docker Hub
-       using Jenkins Pipeline.</p>
-
-    <h3>3. Kubernetes Deployment</h3>
-    <p>Deployed a web application using Kubernetes Pods,
-       Deployments, Services and Rolling Updates.</p>
+    <h2 class="section-title" style="margin-top:40px">Hands-on Lab Projects</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>My Jenkins + GitHub CI/CD Project</h3>
+            <p>Built a practical CI/CD workflow using GitHub,
+            Jenkins and AWS EC2.</p>
+        </div>
+        <div class="card">
+            <h3>Docker CI/CD Project</h3>
+            <p>Built Docker images, pushed them to Docker Hub
+            and deployed a containerized website.</p>
+        </div>
+        <div class="card">
+            <h3>Kubernetes Deployment Project</h3>
+            <p>Practiced Pods, Deployments, Services, scaling,
+            self-healing and rolling updates using Minikube.</p>
+        </div>
+    </div>
 </section>
 
-<section id="contact">
-    <h2>Contact</h2>
-    <p>Email and contact details will be added here.</p>
-    <p>GitHub:
-       <a href="https://github.com/sarvan047">
-       github.com/sarvan047</a>
-    </p>
+<section id="achievements">
+    <h2 class="section-title">Key Achievements</h2>
+    <div class="card">
+        <ul>
+            <li>Supported PCI-DSS and SOC 2 audits with documented controls.</li>
+            <li>Implemented zero-downtime release approaches using GitOps and rolling updates.</li>
+            <li>Integrated security and code-quality scanning into CI/CD pipelines.</li>
+            <li>Automated repetitive operational tasks using Ansible, Python and PowerShell.</li>
+            <li>Saved 8+ hours per week through automation at Getronics.</li>
+            <li>Created runbooks and SOPs to improve incident resolution.</li>
+        </ul>
+    </div>
+</section>
+
+<section id="education">
+    <h2 class="section-title">Education</h2>
+    <div class="card">
+        <h3>B.Sc. Computer Science</h3>
+        <p>Sri Venkateshwaraa College of Arts and Science, Chennai</p>
+        <p class="date">2015</p>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2 class="section-title">Contact Me</h2>
+    <div class="card">
+        <p><b>Location:</b> Chennai, Tamil Nadu, India</p>
+        <p><b>Email:</b>
+            <a href="mailto:sarvands0618@gmail.com">sarvands0618@gmail.com</a>
+        </p>
+        <p><b>LinkedIn:</b>
+            <a href="https://linkedin.com/in/saravanaraj-j-716774369" target="_blank" rel="noopener noreferrer">
+            View LinkedIn Profile</a>
+        </p>
+        <p><b>GitHub:</b>
+            <a href="https://github.com/sarvan047" target="_blank" rel="noopener noreferrer">
+            github.com/sarvan047</a>
+        </p>
+    </div>
 </section>
 
 <footer>
-    <p>© 2026 Saravanaraj | My Portfolio</p>
+    <p>© 2026 Saravanaraj Jayaraman | DevOps Automation Engineer</p>
+    <p>Built with HTML, CSS, Docker and Nginx</p>
 </footer>
 
 </body>
